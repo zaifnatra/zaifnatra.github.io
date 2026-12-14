@@ -12,6 +12,6 @@ Rust + WebAssembly for movement and collision, Three.js + WebGL for graphics, Ja
 
 - `assets/` — app bundles, images, fonts, styles, textures and WebAssembly.
 - `about/`, `experience/`, `projects/`, `outside/`, `resume/` — readable portfolio pages.
-- Root files — homepage, résumé downloads, browser icons, search metadata and old-link redirects.
+- Root files — homepage, resume downloads, browser icons, search metadata and old-link redirects.
 
 This repo contains the published build. Make changes in the [source repo](https://github.com/zaifnatra/website); `npm run deploy` updates this repo.
